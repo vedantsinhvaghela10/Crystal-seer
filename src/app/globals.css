@@ -1,26 +1,42 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  /* Soft Purple for V1 */
+  --color-soft-purple-50: #fdfafc;
+  --color-soft-purple-100: #f8f1f8;
+  --color-soft-purple-200: #f0e1f0;
+  --color-soft-purple-300: #e3c9e3;
+  --color-soft-purple-400: #d1a8d1;
+  --color-soft-purple-500: #bc82bc;
+  --color-soft-purple-600: #a160a1;
+  --color-soft-purple-700: #844c84;
+  --color-soft-purple-800: #6e416e;
+  --color-soft-purple-900: #5d395d;
+  --color-soft-purple-950: #3b203b;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Ocean Blue for V3 */
+  --color-ocean-blue-50: #f0f7fb;
+  --color-ocean-blue-100: #dceef6;
+  --color-ocean-blue-200: #bde0ee;
+  --color-ocean-blue-300: #8fcbe3;
+  --color-ocean-blue-400: #5baed4;
+  --color-ocean-blue-500: #3b94be;
+  --color-ocean-blue-600: #2976a0;
+  --color-ocean-blue-700: #225f82;
+  --color-ocean-blue-800: #1f4f6c;
+  --color-ocean-blue-900: #1e425a;
+  --color-ocean-blue-950: #142a3c;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Fonts */
+  --font-playfair: var(--font-playfair-display);
+  --font-inter: var(--font-inter);
+  --font-cormorant: var(--font-cormorant-garamond);
+  --font-lato: var(--font-lato);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: white;
+  color: #171717;
+  font-family: var(--font-inter), sans-serif;
 }
+
